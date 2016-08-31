@@ -1,4 +1,4 @@
-![Webiness small PHP MVC framework](https://github.com/webiness/webiness/blob/master/public/img/webiness.png)
+![Webiness small PHP MVC framework](https://github.com/webiness/webiness/blob/master/public/img/webiness.png =128x128)
 
 ### What is webiness?
 
