@@ -1,1 +1,1 @@
-![Webiness](public/img/webiness.png) Helps you to create small PHP applications in short time.
+![Webiness small PHP MVC framework](https://github.com/webiness/webiness/blob/master/public/img/webiness.png)
