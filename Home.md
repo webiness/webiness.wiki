@@ -1,4 +1,4 @@
-<img src="https://github.com/webiness/webiness/blob/master/public/img/webiness.png" height=48 width=48/>
+<img alt="Webiness" src="https://github.com/webiness/webiness/blob/master/public/img/webiness.png" height=64 width=64/>
 
 ### What is webiness?
 
